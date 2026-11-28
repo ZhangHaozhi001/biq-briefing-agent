@@ -1,0 +1,28 @@
+{
+  "name": "biq-briefing-agent",
+  "version": "1.0.0",
+  "description": "BIQ Briefing Agent \u2014 a Vercel AI SDK agent whose tools pay for Blockchain IQ market data themselves via x402 (Solana USDC).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "node src/check.js",
+    "demo": "node src/demo.js",
+    "agent": "node src/agent.js",
+    "test": "node --test test/payment-flow.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.125",
+    "@solana/kit": "^8.6.0",
+    "@x402/core": "^2.32.0",
+    "@x402/fetch": "^2.32.0",
+    "@x402/svm": "^2.32.0",
+    "ai": "^7.0.184",
+    "zod": "^4.6.7"
+  },
+  "optionalDependencies": {
+    "undici": "^7.16.0"
+  }
+}
